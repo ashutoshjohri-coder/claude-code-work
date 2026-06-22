@@ -26,42 +26,27 @@
 
     /* ── Header ── */
     .header {
-      background: linear-gradient(135deg, #0a2d6e 0%, #1a56b0 60%, #1e6fd4 100%);
-      padding: 28px 36px 24px;
+      background: #ffffff;
+      padding: 20px 36px 18px;
       text-align: center;
-      position: relative;
+      border-bottom: 3px solid #0a2d6e;
     }
     .header-logos {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 14px;
-      margin-bottom: 16px;
+      gap: 24px;
+      flex-wrap: wrap;
     }
-    .logo-badge {
-      background: #ffffff;
-      border-radius: 8px;
-      padding: 6px 12px;
-      font-size: 13px;
-      font-weight: 800;
-      color: #0a2d6e;
-      letter-spacing: 0.5px;
+    .header-logos img {
+      height: 64px;
+      width: auto;
+      object-fit: contain;
     }
-    .logo-badge span { color: #1a56b0; }
-    .logo-divider { color: rgba(255,255,255,0.4); font-size: 20px; }
-    .header h1 {
-      font-size: 13px;
-      font-weight: 700;
-      color: rgba(255,255,255,0.75);
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      margin-bottom: 6px;
-    }
-    .header h2 {
-      font-size: 30px;
-      font-weight: 900;
-      color: #ffffff;
-      letter-spacing: -0.5px;
+    .logo-divider {
+      width: 1px;
+      height: 56px;
+      background: #d1d5db;
     }
     .accreditation-bar {
       margin-top: 14px;
@@ -71,9 +56,9 @@
       flex-wrap: wrap;
     }
     .acc-chip {
-      background: rgba(255,255,255,0.15);
-      border: 1px solid rgba(255,255,255,0.3);
-      color: #ffffff;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e40af;
       font-size: 11px;
       font-weight: 600;
       padding: 4px 10px;
@@ -428,12 +413,45 @@
   <!-- ── HEADER ── -->
   <div class="header">
     <div class="header-logos">
-      <div class="logo-badge">ABS <span>|</span> Asian Business School</div>
-      <div class="logo-divider">×</div>
-      <div class="logo-badge"><span>Oxford</span> Business College</div>
+
+      <!-- ABS Logo (inline SVG recreation) -->
+      <svg height="64" viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Asian Business School">
+        <!-- Red square badge -->
+        <rect x="0" y="4" width="56" height="56" rx="4" fill="#CC0000"/>
+        <text x="28" y="26" font-family="Arial Black,Arial,sans-serif" font-size="18" font-weight="900" fill="#ffffff" text-anchor="middle">ABS</text>
+        <text x="28" y="40" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.3">GROWTH WITH</text>
+        <text x="28" y="48" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.3">EDUCATION</text>
+        <!-- Text beside badge -->
+        <text x="68" y="28" font-family="Arial Black,Arial,sans-serif" font-size="13" font-weight="900" fill="#1a1a1a">ASIAN</text>
+        <text x="68" y="44" font-family="Arial Black,Arial,sans-serif" font-size="13" font-weight="900" fill="#1a1a1a">BUSINESS</text>
+        <text x="68" y="60" font-family="Arial Black,Arial,sans-serif" font-size="13" font-weight="900" fill="#CC0000">SCHOOL</text>
+      </svg>
+
+      <div class="logo-divider"></div>
+
+      <!-- Oxford Business College Logo (inline SVG recreation) -->
+      <svg height="64" viewBox="0 0 220 70" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Oxford Business College">
+        <!-- Colourful circle -->
+        <circle cx="35" cy="35" r="32" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+        <!-- Coloured arcs -->
+        <path d="M35 3 A32 32 0 0 1 67 35" fill="none" stroke="#f97316" stroke-width="9" stroke-linecap="round"/>
+        <path d="M67 35 A32 32 0 0 1 35 67" fill="none" stroke="#22c55e" stroke-width="9" stroke-linecap="round"/>
+        <path d="M35 67 A32 32 0 0 1 3 35" fill="none" stroke="#a855f7" stroke-width="9" stroke-linecap="round"/>
+        <path d="M3 35 A32 32 0 0 1 35 3" fill="none" stroke="#f43f5e" stroke-width="9" stroke-linecap="round"/>
+        <!-- Dots scattered -->
+        <circle cx="58" cy="13" r="3.5" fill="#f59e0b"/>
+        <circle cx="63" cy="22" r="2.5" fill="#10b981"/>
+        <circle cx="12" cy="18" r="3" fill="#6366f1"/>
+        <circle cx="8"  cy="48" r="2.5" fill="#ec4899"/>
+        <circle cx="50" cy="63" r="3" fill="#f97316"/>
+        <!-- Text: OXFORD large -->
+        <text x="80" y="30" font-family="Arial Black,Arial,sans-serif" font-size="22" font-weight="900" fill="#111111" letter-spacing="-0.5">OXFORD</text>
+        <!-- Text: BUSINESS COLLEGE small -->
+        <text x="80" y="47" font-family="Arial,sans-serif" font-size="10.5" font-weight="700" fill="#444444" letter-spacing="2">BUSINESS</text>
+        <text x="80" y="62" font-family="Arial,sans-serif" font-size="10.5" font-weight="700" fill="#444444" letter-spacing="2">COLLEGE</text>
+      </svg>
+
     </div>
-    <h1>Asian Business School</h1>
-    <h2>Excellence in Management Education</h2>
     <div class="accreditation-bar">
       <span class="acc-chip">AICTE Approved</span>
       <span class="acc-chip">NBA Accredited</span>
